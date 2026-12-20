@@ -18,6 +18,8 @@ minimumReleaseAgeExclude:
   - '@vitest/snapshot@4.1.12'
   - '@vitest/spy@4.1.12'
   - '@vitest/utils@4.1.12'
+  - semver@6.3.2
+  - semver@7.8.6
 # Keep security overrides in one place so package.json cannot shadow them.
 overrides:
   'cross-spawn@>=7.0.0 <7.1.0': 7.1.2
@@ -27,3 +29,5 @@ overrides:
   js-yaml@<4.3.2: 4.3.2
   postcss@<8.5.23: 8.5.23
   source-map-js@>=1.0.0 <1.2.2: 1.2.2
+  'semver@>=6.0.0 <6.3.2': 6.3.2
+  'semver@>=7.0.0 <7.8.6': 7.8.6
